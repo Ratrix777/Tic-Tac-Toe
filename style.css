@@ -1,0 +1,210 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle, rgba(35, 9, 121, 1) 0%, rgba(2, 0, 36, 1) 21%, rgba(2, 0, 36, 1) 38%, rgba(200, 200, 200, 1) 40%, rgba(2, 0, 36, 1) 42%, rgba(2, 0, 36, 1) 66%, rgba(200, 200, 200, 1) 69%, rgba(2, 0, 36, 1) 72%, rgba(0, 0, 0, 1) 100%);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+tr {
+    width: 100%;
+    height: 33.3%;
+    overflow: hidden;
+}
+
+td {
+    width: 33.3%;
+    overflow: hidden;
+}
+
+#brdr1 {
+    border-radius: 60.5px 0 0 0;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+#brdr2 {
+    border-radius: 0 60.5px 0 0;
+    border-left: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+#brdr3 {
+    border-radius: 0 0 0 60.5px;
+    border-top: 1px solid black;
+    border-right: 1px solid black;
+}
+
+#brdr4 {
+    border-radius: 0 0 60.5px 0;
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+}
+
+#brdr5 {
+    border-bottom: 1px solid black;
+}
+
+#brdr6 {
+    border-right: 1px solid black;
+}
+
+#brdr7 {
+    border-left: 1px solid black;
+}
+
+#brdr8 {
+    border-top: 1px solid black;
+}
+
+table {
+    width: 40vw;
+    height: 80vh;
+    margin: 20px auto;
+    border-radius: 64px;
+    border-spacing: 0;
+    border: none;
+    backdrop-filter: saturate(150%) contrast(120%);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(130, 130, 130, 0.2) 40%, rgba(50, 50, 50, 0.1) 100%);
+}
+
+table::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-shadow:
+        inset -3px -3px 10px rgba(0, 0, 0, 0.1),
+        inset 3px 3px 10px rgba(255, 255, 255, 0.3);
+    border-radius: 60.5px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(130, 130, 130, 0.2) 20%, rgba(50, 50, 50, 0.1) 100%);
+    pointer-events: none;
+}
+
+input {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    font-size: 130px;
+}
+
+#endGameScreen {
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(7px) saturate(150%) contrast(120%);
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+#endGameBox {
+    position: absolute;
+    top: 30%;
+    left: 35%;
+    width: 30%;
+    height: 40%;
+    border: none;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 30px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(130, 130, 130, 0.2) 40%, rgba(20, 20, 20, 0.1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#endGameBox::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-shadow:
+        inset -3px -3px 10px rgba(0, 0, 0, 0.1),
+        inset 3px 3px 10px rgba(255, 255, 255, 0.3);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(130, 130, 130, 0.2) 20%, rgba(20, 20, 20, 0.1) 100%);
+    border-radius: 30px;
+    pointer-events: none;
+}
+
+#winner {
+    font-size: 100px;
+}
+
+#result {
+    font-size: 40px;
+}
+
+#hideButton, #resetButton {
+    font-weight: bold;
+    background: linear-gradient(135deg, rgba(119, 156, 224, 0.7) 0%, rgba(39, 93, 194, 0.6) 30%, rgba(2, 62, 173, 0.5) 100%);
+    box-shadow:
+        inset -3px -3px 10px rgba(0, 50, 161, 0.5),
+        inset 3px 3px 10px rgba(119, 156, 224, 0.7);
+    border: none;
+    font-size: 30px;
+    border-radius: 999px;
+}
+
+#hideButton {
+    width: 22%;
+    height: 17%;
+    z-index: 3;
+}
+
+#hideButton:hover, #resetButton:hover {
+    transform: scale(1.12);
+    cursor: pointer;
+}
+
+#hideButton:active, #resetButton:active {
+    transform: scale(0.86);
+    cursor: pointer;
+}
+
+#resetButton {
+    margin-left: 45%;
+    margin-top: -0.7%;
+    height: 6vh;
+    width: 10%;
+    backdrop-filter: blur(7px) saturate(150%) contrast(120%);
+}
+
+input:hover {
+    cursor: pointer;
+}
+
+header {
+    color: lightgray;
+    text-shadow: 3px 3px 3px rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: auto;
+    margin-top: 30px;
+}
+
+footer {
+    color: lightgray;
+    text-shadow: none;
+    position: absolute;
+    top: 97%;
+    left: 1%;
+    z-index: 3;
+}
