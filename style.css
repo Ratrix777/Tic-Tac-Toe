@@ -12,14 +12,19 @@ body {
 }
 
 tr {
-    width: 100%;
     height: 33.3%;
     overflow: hidden;
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+    z-index: 1;
 }
 
 td {
     width: 33.3%;
+    height: 100%;
     overflow: hidden;
+    z-index: 2;
 }
 
 #brdr1 {
@@ -63,23 +68,24 @@ td {
 }
 
 table {
+    position: relative;
     width: 40vw;
     height: 80vh;
     margin: 20px auto;
     border-radius: 64px;
+    table-layout: fixed;
     border-spacing: 0;
     border: none;
+    z-index: 0;
     backdrop-filter: saturate(150%) contrast(120%);
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(130, 130, 130, 0.2) 40%, rgba(50, 50, 50, 0.1) 100%);
 }
 
 table::before {
     content: "";
-    width: 100%;
-    height: 100%;
+    inset: 0;
     position: absolute;
-    top: 0;
-    left: 0;
+    z-index: 3;
     box-shadow:
         inset -3px -3px 10px rgba(0, 0, 0, 0.1),
         inset 3px 3px 10px rgba(255, 255, 255, 0.3);
@@ -128,11 +134,8 @@ input {
 
 #endGameBox::before {
     content: "";
-    width: 100%;
-    height: 100%;
+    inset: 0;
     position: absolute;
-    top: 0;
-    left: 0;
     box-shadow:
         inset -3px -3px 10px rgba(0, 0, 0, 0.1),
         inset 3px 3px 10px rgba(255, 255, 255, 0.3);
