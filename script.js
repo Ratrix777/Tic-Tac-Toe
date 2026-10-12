@@ -40,7 +40,7 @@ function play(field) {
 }
 
 function checkTheResult() {
-    if ((whoseField[0] != 0 && whoseField[0] == whoseField[1] && whoseField[1] == whoseField[2]) || (whoseField[1] != 0 && whoseField[0] == whoseField[4] && whoseField[4] == whoseField[8]) || (whoseField[0] != 0 && whoseField[0] == whoseField[3] && whoseField[3] == whoseField[6])) {
+    if ((whoseField[0] != 0 && whoseField[0] == whoseField[1] && whoseField[1] == whoseField[2]) || (whoseField[0] != 0 && whoseField[0] == whoseField[4] && whoseField[4] == whoseField[8]) || (whoseField[0] != 0 && whoseField[0] == whoseField[3] && whoseField[3] == whoseField[6])) {
         writeTheResult(whoseField[0]);
         disabledField = [true, true, true, true, true, true, true, true, true];
     }
